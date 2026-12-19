@@ -29,7 +29,7 @@ description: Courses taught by Dr. Chia-Kai Chang at National Central University
       <li class="talk reveal">
         <time datetime="{{ t.date }}">{{ t.date | date: "%b %-d, %Y" }}</time>
         <div><h3>{{ t.title }}</h3><p>{{ t.venue }}</p></div>
-        {% if t.video %}<a class="btn btn-ghost" href="{{ t.video }}" target="_blank" rel="noopener">{% include icon.html name="video" %}Video</a>{% endif %}
+        {% if t.video %}<a class="btn btn-ghost" href="{{ t.video }}" target="_blank" rel="noopener">{% include icon.html name="video" %}Video</a>{% endif %}{% if t.link %}<a class="btn btn-ghost" href="{{ t.link }}" target="_blank" rel="noopener">{% include icon.html name="external" %}{{ t.link_label | default: "Details" }}</a>{% endif %}
       </li>
       {% endfor %}
     </ul>

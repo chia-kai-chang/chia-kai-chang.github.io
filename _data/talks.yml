@@ -1,3 +1,16 @@
+# 沒有錄影的場次可以用 link／link_label 連到活動或教材頁（teaching.html 會顯示一顆按鈕）。
+# CISOSE 2026：日期與題目照 uedu.tw app_events.py 的 CISOSE_2026_TUTORIAL（delivered_date）。
+- date: 2026-07-27
+  title: "Building and Verifying AI Systems with Agentic AI: Linking Agentic Development, Data Visualization, and AI Testing"
+  venue: IEEE CISOSE 2026, Fukuoka, Japan. Invited three-hour hands-on tutorial
+  link: https://uedu.tw/cisose-2026-tutorial
+  link_label: Slides and materials
+# Uedu | Garmin Health：當天兩場（研究報告 14:10、Tutorial 15:30），都與 K.-H. Li 共同發表。
+- date: 2026-06-25
+  title: "Validating Garmin Wearables for Classroom HRV Research, and Tutorial: AI x Wearables in Education"
+  venue: "Consumer Wearables in Education and Research: Uedu | Garmin Health, National Central University. Research talk and tutorial with K.-H. Li; event co-hosted with Garmin Health"
+  link: https://uedu.tw/uedu-garmin-2026
+  link_label: Event page
 - date: 2025-08-13
   title: AY114 New Faculty Workshop — Uedu Digital AI-Assisted Teaching Platform
   venue: National Central University
@@ -20,5 +33,5 @@
   video: https://borglab.quickconnect.to/d/s/11fQaAofdtCXcjwPRdQ5LCM7yQgZjVy1/uqqjBTyyj8OFShpf38qI80rFU-H5TOzZ-tLEA7yIF9gs
 - date: 2024-05-03
   title: "Chat As Learning: Reducing Learning Burden with Modular Digital Virtual Learning Companions"
-  venue: Department of Hakka Language and Social Sciences, NCU — invited by Prof. Liao Chang-Yen (AIES SIG)
+  venue: Online, NSTC Information Education SIG on AI in Education and Society (AIES SIG) — invited by Prof. Liao Chang-Yen
   video: https://borglab.quickconnect.to/d/s/14zmTTwUwSqIyc5BieJE2X0wVjX5OC38/BdGU7_uYMpVbHeT1LQeMKbCqTSHmlVjx-47OA5pYXlgw
